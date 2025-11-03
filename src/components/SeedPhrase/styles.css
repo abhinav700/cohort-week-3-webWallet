@@ -1,0 +1,7 @@
+.seed-phrase_container{
+  color: white;
+}
+
+.seed-phrase_container input::placeholder{
+  color: rgb(165, 163, 163);
+}
